@@ -1,0 +1,180 @@
+:root {
+  --bg: #0a0d16;
+  --panel: #151c2f;
+  --text: #e5e8ff;
+  --muted: #9ba7d6;
+  --accent: #6af6ff;
+  --accent-2: #ff66f5;
+  --good: #73ffb6;
+  --warn: #ffc266;
+  --danger: #ff5d73;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(circle at 20% 20%, #19223f, var(--bg));
+  color: var(--text);
+}
+
+.layout {
+  width: min(1400px, 96vw);
+  margin: 1rem auto;
+  display: grid;
+  grid-template-columns: 2.3fr 1fr;
+  gap: 1rem;
+}
+
+.panel {
+  background: linear-gradient(180deg, #1b2440, #10182d);
+  border: 1px solid #32416d;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.game-panel {
+  position: relative;
+  padding: 1rem;
+}
+
+.panel-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.03em;
+}
+
+.panel-header p {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--muted);
+}
+
+canvas {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #2e3d67;
+  display: block;
+  background: #03050b;
+}
+
+.hud-panel {
+  padding: 1rem;
+}
+
+.hud-panel h2,
+.hud-panel h3 {
+  margin: 0.25rem 0 0.65rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.stat-grid div {
+  background: #141d37;
+  border: 1px solid #2d3a60;
+  border-radius: 8px;
+  padding: 0.45rem 0.55rem;
+}
+
+.stat-grid span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.stat-grid strong {
+  font-size: 1.02rem;
+}
+
+ul {
+  margin: 0 0 1rem;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+kbd {
+  background: #28365f;
+  border: 1px solid #415487;
+  border-radius: 6px;
+  padding: 0.05rem 0.3rem;
+  color: var(--accent);
+}
+
+.upgrade-list {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.upgrade {
+  border: 1px solid #3d4f7e;
+  background: #141d37;
+  border-radius: 8px;
+  padding: 0.55rem;
+  cursor: pointer;
+}
+
+.upgrade:hover {
+  border-color: var(--accent);
+}
+
+.upgrade h4 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.upgrade p {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(4, 8, 18, 0.7);
+  border-radius: 14px;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-card {
+  width: min(520px, 90%);
+  background: #121b32;
+  border: 1px solid #3f5184;
+  border-radius: 12px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.overlay-card h2 {
+  margin-top: 0;
+}
+
+.overlay-card button {
+  margin-top: 0.75rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #061222;
+  font-weight: 700;
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  cursor: pointer;
+}
+
+@media (max-width: 1080px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
