@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Rift: Timebreaker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel game-panel">
+        <header class="panel-header">
+          <h1>Neon Rift: Timebreaker</h1>
+          <p>Survive rogue shards, bend time, and outscore the storm.</p>
+        </header>
+
+        <canvas id="game" width="960" height="560" aria-label="Neon Rift gameplay"></canvas>
+
+        <div id="overlay" class="overlay hidden">
+          <div class="overlay-card">
+            <h2 id="overlay-title"></h2>
+            <p id="overlay-text"></p>
+            <button id="overlay-button">Start Run</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel hud-panel">
+        <h2>Loadout</h2>
+        <div class="stat-grid">
+          <div><span>Score</span><strong id="score">0</strong></div>
+          <div><span>Best</span><strong id="best-score">0</strong></div>
+          <div><span>Wave</span><strong id="wave">1</strong></div>
+          <div><span>Shards</span><strong id="shards">0</strong></div>
+          <div><span>HP</span><strong id="hp">100</strong></div>
+          <div><span>Energy</span><strong id="energy">100</strong></div>
+          <div><span>Combo</span><strong id="combo">x1.0</strong></div>
+          <div><span>Danger</span><strong id="danger">Low</strong></div>
+        </div>
+
+        <h3>Controls</h3>
+        <ul>
+          <li><kbd>WASD</kbd> Move</li>
+          <li><kbd>Mouse</kbd> Aim</li>
+          <li><kbd>Left Click</kbd> Fire</li>
+          <li><kbd>Space</kbd> Dash</li>
+          <li><kbd>Shift</kbd> Time Pulse</li>
+        </ul>
+
+        <h3>Upgrade Draft (between waves)</h3>
+        <div id="upgrades" class="upgrade-list"></div>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
